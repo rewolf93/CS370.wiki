@@ -1,0 +1,2 @@
+1. Install [Python 3.8](https://www.python.org/downloads/)
+1. Install your text editor of choice. [Visual Studio Code](https://code.visualstudio.com/download) and [PyCharm Community](https://www.jetbrains.com/pycharm/download/) are two that are recommended. PyCharm is an IDE which may help you learn Python faster.
