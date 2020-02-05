@@ -22,4 +22,10 @@
 * [shift]+[ctrl]+[z}:redo
 ### Move/scale/rotate
 * [f1] or [space]: switch to selector mode
-* 
+* click object to select, will see 8 arrows shaped handles that can be used to manipulate object
+* Move the object by dragging it. (Press [ctrl to restrict movement to horizontal and vertical.)
+* Scale the object by dragging any handle. (Press [ctrl] to preserve the original height/width ratio.)
+* Clicking object again will change the handles and allow you to:
+* Rotate the object by dragging corner handles. (Press [ctrl] to restrict rotation to 15 degree steps. Drag the cross mark to position the center of rotation.)
+* Skew (shear) the object by dragging non-corner handles. (Press [ctrl] to restrict skewing to 15 degree steps.)
+* While in Selector, you can also use the numeric entry fields in the Controls bar (above the canvas) to set exact values for coordinates (X and Y) and size (W and H) of the selection.
