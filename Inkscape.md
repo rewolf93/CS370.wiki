@@ -1,5 +1,5 @@
 # Basics
-
+_Most of this section is taken from the Inkscape website's tutorial page_ [https://inkscape.org/doc/tutorials/basic/tutorial-basic.html](https://inkscape.org/doc/tutorials/basic/tutorial-basic.html)
 ***
 ### Panning canvas
 * [ctrl]+[arrow]-->pan using keyboard
