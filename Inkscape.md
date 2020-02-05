@@ -29,3 +29,8 @@ _Most of this section is taken from the Inkscape website's tutorial page_ [https
 * Rotate the object by dragging corner handles. (Press [ctrl] to restrict rotation to 15 degree steps. Drag the cross mark to position the center of rotation.)
 * Skew (shear) the object by dragging non-corner handles. (Press [ctrl] to restrict skewing to 15 degree steps.)
 * While in Selector, you can also use the numeric entry fields in the Controls bar (above the canvas) to set exact values for coordinates (X and Y) and size (W and H) of the selection.
+### Transforming by key
+* move:[arrow] keys
+* scale: [<]&[>] keys
+* rotate: [[]&[]] keys
+* 
