@@ -32,5 +32,5 @@ _Most of this section is taken from the Inkscape website's tutorial page_ [https
 ### Transforming by key
 * move:[arrow] keys
 * scale: [<]&[>] keys
-* rotate: [[]&[]] keys
+* rotate: [ & ] keys
 * 
