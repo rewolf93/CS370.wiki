@@ -37,3 +37,7 @@ _I'm putting it all here so everything is in one place_
 with the transform keys. For example, [alt] + [arrows] will move the selection by 1 pixel at the current zoom (i.e. by 1 screen pixel, not to be confused with the px unit which is an SVG length unit independent of zoom). This means that if you zoom in, one [alt] + [arrow] will result in a smaller absolute movement which will still look like one-pixel nudge on your screen. It is thus possible to position objects with arbitrary precision simply by zooming in or out as needed.
 
 > Similarly, [alt] + [>] and [alt] + [<] scale selection so that its visible size changes by one screen pixel, and [alt] + [ and [alt] + ] rotate it so that its farthest-from-center point moves by one screen pixel.
+***
+# Important for project!
+***
+If you select an object and hit [shift]+[ctrl]+[o] you will bring up object properties. In there it is possible to give items unique id's and labels. I believe this is how we will be able interact with objects in the game.
