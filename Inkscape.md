@@ -30,7 +30,9 @@ _Most of this section is taken from the Inkscape website's tutorial page_ [https
 * Skew (shear) the object by dragging non-corner handles. (Press [ctrl] to restrict skewing to 15 degree steps.)
 * While in Selector, you can also use the numeric entry fields in the Controls bar (above the canvas) to set exact values for coordinates (X and Y) and size (W and H) of the selection.
 ### Transforming by key
-* move:[arrow] keys
-* scale: [<]&[>] keys
-* rotate: [ & ] keys
-* 
+> You can use the keyboard to move ([arrow] keys), scale ([<] and [>] keys), and rotate ([ and ] keys) objects. Default moves and scales are by 2 px; with [shift], you move by 10 times that.[ctrl] + [>] and [ctrl] + [<] scale up or down to 200% or 50% of the original, respectively. Default rotates are by 15 degrees; with [ctrl], you rotate by 90 degrees.
+
+> However, perhaps the most useful are pixel-size transformations, invoked by using [alt]
+with the transform keys. For example, [alt] + [arrows] will move the selection by 1 pixel at the current zoom (i.e. by 1 screen pixel, not to be confused with the px unit which is an SVG length unit independent of zoom). This means that if you zoom in, one [alt] + [arrow] will result in a smaller absolute movement which will still look like one-pixel nudge on your screen. It is thus possible to position objects with arbitrary precision simply by zooming in or out as needed.
+
+> Similarly, [alt] + [>] and [alt] + [<] scale selection so that its visible size changes by one screen pixel, and [alt] + [ and [alt] + ] rotate it so that its farthest-from-center point moves by one screen pixel.
