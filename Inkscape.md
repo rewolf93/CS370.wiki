@@ -37,7 +37,15 @@ _I'm putting it all here so everything is in one place_
 with the transform keys. For example, [alt] + [arrows] will move the selection by 1 pixel at the current zoom (i.e. by 1 screen pixel, not to be confused with the px unit which is an SVG length unit independent of zoom). This means that if you zoom in, one [alt] + [arrow] will result in a smaller absolute movement which will still look like one-pixel nudge on your screen. It is thus possible to position objects with arbitrary precision simply by zooming in or out as needed.
 
 > Similarly, [alt] + [>] and [alt] + [<] scale selection so that its visible size changes by one screen pixel, and [alt] + [ and [alt] + ] rotate it so that its farthest-from-center point moves by one screen pixel.
+
+Rather than continue to copy all of this information, I'm going to post links to the various tutorial pages on the website, they explain things much better than I can and they're pretty easy to work through. If you guys want me to put all the information in one place I'm happy to do so.
+[https://inkscape.org/learn/](https://inkscape.org/learn/)
+The first three tutorials in particular are a great introduction to the software, while the one on bitmaps will be important for the project. 
 ***
 # Important for project!
 ***
 If you select an object and hit [shift]+[ctrl]+[o] you will bring up object properties. In there it is possible to give items unique id's and labels. I believe this is how we will be able interact with objects in the game.
+
+[shift]+[alt]+[B] opens a bitmap menu that lets you upload pictures and create bitmaps based on those images.
+
+It is possible to create layers in inkscape. It is likely that in the future this feature will be sufficient for creating things like bridges, tunnels, etc. 
