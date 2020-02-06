@@ -49,3 +49,5 @@ If you select an object and hit [shift]+[ctrl]+[o] you will bring up object prop
 [shift]+[alt]+[B] opens a bitmap menu that lets you upload pictures and create bitmaps based on those images.
 
 It is possible to create layers in inkscape. It is likely that in the future this feature will be sufficient for creating things like bridges, tunnels, etc. 
+
+I will show you guys these features in class, will have to figure out how to integrate with rest of project. 
